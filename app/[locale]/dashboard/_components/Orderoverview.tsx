@@ -1,0 +1,91 @@
+"use client";
+import React from "react";
+import { useTranslations } from "next-intl";
+export default function Orderoverview() {
+  const t = useTranslations();
+  return (
+    <div className="shadow-xl p-8 rounded-2xl my-2 w-full bg-white lg:w-1/2">
+      <h2 className="text-xl md:text-3xl font-bold text-purple-950">
+        {t("dashboard.OrderOverview")}
+      </h2>
+      <p className="text-purple-950 font-semibold text-md">
+        {t("dashboard.thismonth")}
+      </p>
+      <div className="flex flex-col justify-start items-start gap-2.5 mt-4">
+        <div className="flex justify-center items-center gap-5  ">
+          <img src="/assets/jars.svg" alt="jars" className="w-8 h-8" />
+
+          <div>
+            <h3 className="font-bold text-md md:text-lg text-purple-950">
+              {t("dashboard.Designchanges")}
+            </h3>
+            <p className="text-purple-950  font-bold text-sm md:text-md">
+              22 DEC 7:20 PM
+            </p>
+          </div>
+        </div>
+        <div className="flex justify-center items-center gap-5 ">
+          <img src="/assets/html.png" alt="html" className="w-8 h-8" />
+          <div>
+            <h3
+              className="font-bold  md:text-lg text-md
+                text-purple-950"
+            >
+              {t("dashboard.Neworder")}
+            </h3>
+            <p className="text-purple-950 font-bold text-sm  md:text-md ">
+              21 DEC 11 PM
+            </p>
+          </div>
+        </div>
+        <div className="flex justify-center items-center gap-5 ">
+          <img src="/assets/basket.png" alt="basket" className="w-8 h-8" />
+          <div>
+            <h3 className="font-bold text-md md:text-lg text-purple-950">
+              {t("dashboard.ServerpaymentsforApril")}
+            </h3>
+            <p className="text-purple-950 font-bold text-sm  md:text-md ">
+              21 DEC 9:34 PM
+            </p>
+          </div>
+        </div>
+        <div className="flex justify-center items-center gap-5 ">
+          <img src="/assets/card.png" alt="card" className="w-8 h-8" />
+          <div>
+            <h3 className="font-bold text-md md:text-lg text-purple-950">
+              {t("dashboard.Newcardaddedfororder")}
+            </h3>
+            <p className="text-purple-950 font-bold text-sm md:text-md">
+              20 DEC 2:20 AM
+            </p>
+          </div>
+        </div>
+        <div className="flex justify-center items-center gap-5 ">
+          <img src="/assets/key.png" alt="key" className="w-8 h-8" />
+          <div>
+            <h3 className="font-bold text-md md:text-lg text-purple-950">
+              {t("dashboard.Unlockpackagesfordevelopment")}
+            </h3>
+            <p className="text-purple-950 font-bold text-sm md:text-md ">
+              18 DEC 4:54 AM
+            </p>
+          </div>
+        </div>
+        <div className="flex justify-center items-center gap-5 ">
+          <img src="/assets/order.png" alt="order" className="w-8 h-8" />
+          <div>
+            <h3
+              className="font-bold text-md md:text-lg
+                text-purple-950"
+            >
+              {t("dashboard.Neworder#9")}
+            </h3>
+            <p className="text-purple-950 font-bold text-sm md:text-md">
+              17 DEC
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
